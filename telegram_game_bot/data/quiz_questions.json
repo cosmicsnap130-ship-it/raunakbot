@@ -1,0 +1,28 @@
+{
+  "GK": [
+    {"q": "Bharat ki rajdhani kya hai?", "options": ["Mumbai", "Delhi", "Kolkata", "Chennai"], "answer": 1},
+    {"q": "Sabse lamba nadi kaunsi hai (world)?", "options": ["Ganga", "Amazon", "Nile", "Yangtze"], "answer": 2},
+    {"q": "Bharat ka rashtriya pashu kya hai?", "options": ["Sher", "Bagh", "Hathi", "Mor"], "answer": 1},
+    {"q": "Taj Mahal kis shehar me hai?", "options": ["Delhi", "Agra", "Jaipur", "Lucknow"], "answer": 1},
+    {"q": "Sabse chhota grah kaunsa hai?", "options": ["Mercury", "Mars", "Venus", "Pluto"], "answer": 0},
+    {"q": "Bharat ka rashtriya khel kya hai?", "options": ["Cricket", "Hockey", "Football", "Kabaddi"], "answer": 1},
+    {"q": "Duniya ka sabse bada registan kaunsa hai?", "options": ["Thar", "Sahara", "Gobi", "Antarctic"], "answer": 3},
+    {"q": "Bharat me kitne rajya hain?", "options": ["27", "28", "29", "30"], "answer": 1}
+  ],
+  "Bollywood": [
+    {"q": "\"Kaho Naa... Pyaar Hai\" mein hero kaun tha?", "options": ["Hrithik Roshan", "Shah Rukh Khan", "Salman Khan", "Aamir Khan"], "answer": 0},
+    {"q": "\"Sholay\" film ka villain kaun tha?", "options": ["Mogambo", "Gabbar Singh", "Shakaal", "Loin"], "answer": 1},
+    {"q": "\"Dangal\" film kis khel par based hai?", "options": ["Boxing", "Wrestling", "Cricket", "Hockey"], "answer": 1},
+    {"q": "\"3 Idiots\" me Aamir Khan ka character naam kya tha?", "options": ["Rancho", "Raju", "Farhan", "Chatur"], "answer": 0},
+    {"q": "Deepika Padukone ki debut film kaunsi thi?", "options": ["Om Shanti Om", "Chennai Express", "Cocktail", "Padmaavat"], "answer": 0},
+    {"q": "\"Lagaan\" film kis saal release hui thi?", "options": ["1999", "2001", "2003", "2005"], "answer": 1}
+  ],
+  "Sports": [
+    {"q": "Cricket World Cup 2011 kisne jeeta tha?", "options": ["Australia", "Sri Lanka", "India", "Pakistan"], "answer": 2},
+    {"q": "Football me ek team me kitne players hote hain?", "options": ["9", "10", "11", "12"], "answer": 2},
+    {"q": "Olympics kitne saal me hote hain?", "options": ["2", "3", "4", "5"], "answer": 2},
+    {"q": "Sachin Tendulkar ne kitne international centuries banaye?", "options": ["90", "100", "105", "95"], "answer": 1},
+    {"q": "Badminton me shuttle kya kehlata hai?", "options": ["Puck", "Shuttlecock", "Ball", "Disc"], "answer": 1},
+    {"q": "FIFA World Cup 2022 kisne jeeta?", "options": ["France", "Brazil", "Argentina", "Germany"], "answer": 2}
+  ]
+}
